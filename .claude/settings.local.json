@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(copy:*)",
+      "Bash(cmd:*)",
+      "Bash(explorer \"C:\\\\WEB_SPACEWORKS\\\\admin_fix\\\\admin-dsa-main\\\\build\")"
+    ]
+  }
+}
